@@ -89,7 +89,35 @@ public class Main {
         } else {
             System.out.println("You are not enrolled as a student.");
         }
+
+        System.out.print("Enter your age: ");
+        int newAge = scanner.nextInt();
+        scanner.nextLine();
+        System.out.print("Enter your favorite color: ");
+        String favColor = scanner.nextLine();
+        System.out.println("You are " + newAge + " years old.");
+        System.out.println("You like the color " + favColor);
+
+
+        // Calculate the area of a rectangle
+        double width = 0;
+        double height = 0;
+        double area = 0;
+        System.out.print("Enter the width: ");
+        width = scanner.nextDouble();
+        System.out.println("Enter the height: ");
+        height = scanner.nextDouble();
+        area = width * height;
+        System.out.println("The area is: " + area + "cm^2");
         scanner.close();
+
+        /* When you are using the scanner to take an int/double value before a string,
+         always use scanner.nextLine() to prevent it from taking the int/double statement
+         as the answer for the string.
+         You can only use one scanner in a program.
+         */
+
+
 
     }
 }
